@@ -4,6 +4,8 @@
 
 ![HTML5](https://img.shields.io/badge/HTML5-5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-3-1572B6?logo=css3&logoColor=white) ![Project](https://img.shields.io/badge/status-early%20portfolio%20snapshot-informational)
 
+[![Live résumé website](https://img.shields.io/badge/Live_Resume-Open-0A66C2?style=for-the-badge)](https://lakshita1807.github.io/Lakshita.github.io/)
+
 An early frontend project presenting résumé content in a simple, structured web layout. It is a project snapshot, not a guarantee that the résumé details are current.
 
 ## Highlights
@@ -24,7 +26,7 @@ cd Lakshita.github.io
 python -m http.server 8000
 ```
 
-Open [http://localhost:8000](http://localhost:8000). Alternatively, open `index.html` in a browser.
+Open `http://localhost:8000`. Alternatively, open `index.html` in a browser.
 
 | File | Role |
 | --- | --- |
