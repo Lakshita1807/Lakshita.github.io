@@ -2,15 +2,15 @@
 
 **A compact, two-column résumé built with HTML and CSS.**
 
-![HTML5](https://img.shields.io/badge/HTML5-5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-3-1572B6?logo=css3&logoColor=white) ![Project](https://img.shields.io/badge/status-early%20portfolio%20snapshot-informational)
+![HTML5](https://img.shields.io/badge/HTML5-5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-3-1572B6?logo=css3&logoColor=white) ![Project](https://img.shields.io/badge/status-r%C3%A9sum%C3%A9%20website-informational)
 
 [![Live résumé website](https://img.shields.io/badge/Live_Resume-Open-0A66C2?style=for-the-badge)](https://lakshita1807.github.io/Lakshita.github.io/)
 
-An early frontend project presenting résumé content in a simple, structured web layout. It is a project snapshot, not a guarantee that the résumé details are current.
+A frontend résumé website presenting Lakshita’s education, technical skills, research, projects, internships and campus leadership in its original two-column web layout. The content was refreshed from her January 2027 résumé.
 
 ## Highlights
 
-- Semantic sections for profile, skills, education, projects and certifications
+- Semantic sections for profile, skills, education, research, projects, experience, leadership and certifications
 - A clean two-column layout with contact and professional-profile links
 - Font Awesome icons for visual context
 
